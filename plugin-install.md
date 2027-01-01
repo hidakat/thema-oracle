@@ -11,9 +11,7 @@
 | パソコンのChatGPTアプリで、JPROサイトから書誌を取得し、Themaを推論させたい（手元の書誌ファイルも使えます）。 | [アプリ版 1.8.7（ZIP）](https://github.com/hidakat/thema-oracle/releases/download/plugins-2026-11-20-desktop187/thema-oracle-desktop-1.8.7.zip) |
 | ブラウザのChatGPTに、手元のExcelファイルをアップロードしてThemaを推論させたい。 | [Web版 1.5.12（ZIP）](https://github.com/hidakat/thema-oracle/releases/download/plugins-2026-11-14-web1512/thema-oracle-web-1.5.12.zip) |
 
-試行用の案内を受け取った方は、案内にある版のZIPを使ってください。
-
-**書誌を渡す前に**　どちらの版でも推論に使う情報はChatGPTに送られます。Web版はExcelファイル全体を公開者のサーバーにも送ります。社外に送れない資料は使用しないでください。[送信と保存の詳細](#データの行き先)
+**書誌を渡す前に**　どちらの版でも推論に使う情報はChatGPTに送られます。Web版は書誌Excelファイル全体を公開者のサーバーにも送ります。社外に送れない資料は使用しないでください。[送信と保存の詳細](#データの行き先)
 
 ## インストール
 
